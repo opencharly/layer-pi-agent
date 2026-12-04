@@ -47,7 +47,7 @@ terminal profile (terminal).
 - `pi-agent-runner.mjs` — the native runner entrypoint.
 - `charly-agent-tui.mjs` — the Pi-TUI controller.
 - `package.json` — the pinned npm package spec.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
