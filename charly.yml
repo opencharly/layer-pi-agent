@@ -13,9 +13,10 @@ pi-agent:
             sessions/events and invokes only the typed `charly agent` API.
         require:
             - '@github.com/opencharly/layer-nodejs:v2026.272.0322'
-        volume:
-            - name: sessions
-              path: ~/.pi/agent/sessions
+        mount:
+            sessions:
+                path: ~/.pi/agent/sessions
+                lease: exclusive
         agent_provide:
             - provider: pi
               protocol_version: 2
